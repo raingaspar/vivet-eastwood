@@ -58,5 +58,5 @@ The clothing catalog contains 10 different product listings. Each product includ
 
 ## Project Links
 
-- GitHub Repository: [Insert your GitHub repository URL here]
-- Live Website: [Insert your Vercel deployment URL here]
+- GitHub Repository: https://github.com/raingaspar/vivet-eastwood
+- Live Website: https://vivet-eastwood.vercel.app/
